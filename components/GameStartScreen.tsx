@@ -68,9 +68,6 @@ const styles = StyleSheet.create({
   rootScreen: {
     flex: 1,
   },
-  backgroundImage: {
-    opacity: 0.15,
-  },
   formContainer: {
     marginTop: 100,
     marginHorizontal: 24,
